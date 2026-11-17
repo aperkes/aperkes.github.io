@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>3dPrints on Ammon Perkes personal webpage</title>
+    <link>https://aperkes.github.io/tags/3dprints/</link>
+    <description>Recent content in 3dPrints on Ammon Perkes personal webpage</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <copyright>Site via Hugo. Theme: Airspace, copyright &amp;copy; 2020 [Themefisher](https://themefisher.com) All Rights Reserved</copyright>
+    <lastBuildDate>Tue, 10 Nov 2026 11:07:10 +0600</lastBuildDate>
+    <atom:link href="https://aperkes.github.io/tags/3dprints/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The little prints.</title>
+      <link>https://aperkes.github.io/blog/blogpost-3dprints/</link>
+      <pubDate>Tue, 10 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/blog/blogpost-3dprints/</guid>
+      <description>&lt;p&gt;We’re back in hardware mode!&lt;/p&gt;&#xA;&lt;p&gt;I somewhat famously spent a lot of my PhD (unsuccessfully) trying to get these miniature carbon fiber electrodes to work. That failure was sort of a formative experience for me which I’ve written about elsewhere, but one of the many benefits of that was I got pretty good at designing models for 3D printing. I haven’t had an opportunity to do that for a while, but we’re in the process of updating the cameras on our tracking system in order to see our fish tattoos (elastomer tags we give the fish for individual ID). As often happens when working with raspberry pi’s, the thing you want never &lt;em&gt;quite&lt;/em&gt; exists, so after a bit of hemming and hawing, I just decided to make it myself.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

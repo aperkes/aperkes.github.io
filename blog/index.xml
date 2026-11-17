@@ -7,8 +7,29 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Site via Hugo. Theme: Airspace, copyright &amp;copy; 2020 [Themefisher](https://themefisher.com) All Rights Reserved</copyright>
-    <lastBuildDate>Tue, 07 Jul 2026 11:07:10 +0600</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 11:07:10 +0600</lastBuildDate>
     <atom:link href="https://aperkes.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The most useful code I&#39;ve ever produced</title>
+      <link>https://aperkes.github.io/blog/blogpost-aggieai/</link>
+      <pubDate>Tue, 17 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/blog/blogpost-aggieai/</guid>
+      <description>&lt;p&gt;I don’t think I’ve talked about idTracker here before. I presented the original IdTracker paper at a journal club in 2015 or so, shortly after it came out. The original method is bafflingly beautiful. Using a bit of clever feature selection, they made a rotationally invariant representation that captured fine details of fish appearance while reducing it down to a small matrix, perfect for classic Machine Learning algorithms. They paired this with a very slick algorithm for progressively building representations, and they were able to do miracles: reliably distinguishing between a hundred fish that (to us) look completely identical. That was in my second year of grad school, and it was one of the papers that got me really excited for the potential of computer vision in quantifying animal behavior.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The little prints.</title>
+      <link>https://aperkes.github.io/blog/blogpost-3dprints/</link>
+      <pubDate>Tue, 10 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/blog/blogpost-3dprints/</guid>
+      <description>&lt;p&gt;We’re back in hardware mode!&lt;/p&gt;&#xA;&lt;p&gt;I somewhat famously spent a lot of my PhD (unsuccessfully) trying to get these miniature carbon fiber electrodes to work. That failure was sort of a formative experience for me which I’ve written about elsewhere, but one of the many benefits of that was I got pretty good at designing models for 3D printing. I haven’t had an opportunity to do that for a while, but we’re in the process of updating the cameras on our tracking system in order to see our fish tattoos (elastomer tags we give the fish for individual ID). As often happens when working with raspberry pi’s, the thing you want never &lt;em&gt;quite&lt;/em&gt; exists, so after a bit of hemming and hawing, I just decided to make it myself.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New paper alert, and we&#39;re in the news!</title>
+      <link>https://aperkes.github.io/blog/blogpost-currbio/</link>
+      <pubDate>Sat, 17 Oct 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/blog/blogpost-currbio/</guid>
+      <description>&lt;p&gt;My paper is out in Current Biology! &lt;a href=&#34;https://www.cell.com/current-biology/fulltext/S0960-9822%2826%2901124-3&#34;&gt;Group-level phenotypes are idiosyncratic yet unpredictable over development in a clonal fish&lt;/a&gt;. The title is a bit of a mouthful, so let’s break it down, there’s a lot going on here.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>There&#39;s more than one way to be a professional climber.</title>
       <link>https://aperkes.github.io/blog/blogpost-climbing/</link>

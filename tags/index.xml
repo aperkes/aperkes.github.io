@@ -7,8 +7,43 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>Site via Hugo. Theme: Airspace, copyright &amp;copy; 2020 [Themefisher](https://themefisher.com) All Rights Reserved</copyright>
-    <lastBuildDate>Tue, 07 Jul 2026 11:07:10 +0600</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 11:07:10 +0600</lastBuildDate>
     <atom:link href="https://aperkes.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Code</title>
+      <link>https://aperkes.github.io/tags/code/</link>
+      <pubDate>Tue, 17 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/tags/code/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Misc</title>
+      <link>https://aperkes.github.io/tags/misc/</link>
+      <pubDate>Tue, 17 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/tags/misc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>3dPrints</title>
+      <link>https://aperkes.github.io/tags/3dprints/</link>
+      <pubDate>Tue, 10 Nov 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/tags/3dprints/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Papers</title>
+      <link>https://aperkes.github.io/tags/papers/</link>
+      <pubDate>Sat, 17 Oct 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/tags/papers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Science</title>
+      <link>https://aperkes.github.io/tags/science/</link>
+      <pubDate>Sat, 17 Oct 2026 11:07:10 +0600</pubDate>
+      <guid>https://aperkes.github.io/tags/science/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Climbing</title>
       <link>https://aperkes.github.io/tags/climbing/</link>
@@ -17,31 +52,10 @@
       <description></description>
     </item>
     <item>
-      <title>Misc</title>
-      <link>https://aperkes.github.io/tags/misc/</link>
-      <pubDate>Tue, 07 Jul 2026 11:07:10 +0600</pubDate>
-      <guid>https://aperkes.github.io/tags/misc/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Code</title>
-      <link>https://aperkes.github.io/tags/code/</link>
-      <pubDate>Thu, 16 Oct 2025 11:07:10 +0600</pubDate>
-      <guid>https://aperkes.github.io/tags/code/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Workshop</title>
       <link>https://aperkes.github.io/tags/workshop/</link>
       <pubDate>Sat, 13 Sep 2025 11:07:10 +0600</pubDate>
       <guid>https://aperkes.github.io/tags/workshop/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Papers</title>
-      <link>https://aperkes.github.io/tags/papers/</link>
-      <pubDate>Tue, 20 May 2025 11:07:10 +0600</pubDate>
-      <guid>https://aperkes.github.io/tags/papers/</guid>
       <description></description>
     </item>
     <item>
@@ -77,13 +91,6 @@
       <link>https://aperkes.github.io/tags/data/</link>
       <pubDate>Wed, 21 Oct 2020 11:15:10 +0600</pubDate>
       <guid>https://aperkes.github.io/tags/data/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Science</title>
-      <link>https://aperkes.github.io/tags/science/</link>
-      <pubDate>Wed, 21 Oct 2020 11:15:10 +0600</pubDate>
-      <guid>https://aperkes.github.io/tags/science/</guid>
       <description></description>
     </item>
     <item>
